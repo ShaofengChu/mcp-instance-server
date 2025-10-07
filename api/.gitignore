@@ -1,0 +1,19 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# C extensions
+*.so
+
+# Virtual Environments
+venv/
+.venv/
+
+# Environment variables
+.env
+
+# IDE-specific files
+.vscode/
+.idea/
